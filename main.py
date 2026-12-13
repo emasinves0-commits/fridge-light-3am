@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "He's hacking at his sister's birthday cake, mumbling "
-    "\"it's losing moisture\"; Grandma takes the breakfast blame "
-    "— she needs her teeth in for this crime."
+    "Third night I've watched him hack his sister's birthday cake, "
+    "mumbling \"it's losing moisture\"; at breakfast he'll blame "
+    "Grandma — Grandma moved out in March."
 )
 
 

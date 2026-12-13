@@ -1,20 +1,11 @@
-import os
-
-LINE = (
+# The fridge light saw everything at 3 a.m.
+entry = (
     "Third night I've watched him hack his sister's birthday cake, "
     "mumbling \"it's losing moisture\"; at breakfast he'll blame "
-    "Grandma — Grandma moved out in March."
+    "Grandma \u2014 Grandma moved out in March."
 )
 
-
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE)
-    os.chmod(path, 0o644)
-
-
-if __name__ == "__main__":
-    main()
+assert len(entry) <= 200, len(entry)
+with open("entry.txt", "w", encoding="utf-8") as f:
+    f.write(entry + "\n")
+print(entry)

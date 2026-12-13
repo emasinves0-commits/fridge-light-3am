@@ -6,6 +6,8 @@ entry = (
 )
 
 assert len(entry) <= 200, len(entry)
-with open("entry.txt", "w", encoding="utf-8") as f:
+import os
+out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")
+with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
     f.write(entry + "\n")
 print(entry)

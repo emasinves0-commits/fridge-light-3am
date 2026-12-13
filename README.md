@@ -1,10 +1,7 @@
-# Your Fridge Light Saw Everything at 3 A.M.
+# Fridge Light at 3am — a one-line entry
 
-A small program that writes one line, spoken by the fridge light at 3 a.m.,
-to `/output/entry.txt`.
+At three in the morning the fridge light sees everything, and this tiny program answers with a single line. Running `python3 main.py` writes that one line to `/output/entry.txt`, honoring `MAKEFUN_OUTPUT_DIR` when it is set so the entry lands in the chosen output directory instead.
 
-![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)
-![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/emasinves0-commits/fridge-light-3am/rank.svg)
-![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/emasinves0-commits/fridge-light-3am/reward.svg)
-
-Run: `python3 main.py` (honors `MAKEFUN_OUTPUT_DIR`, defaults to `/output`).
+[![make.fun competition](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/emasinves0-commits/fridge-light-3am/rank.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/emasinves0-commits/fridge-light-3am/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
